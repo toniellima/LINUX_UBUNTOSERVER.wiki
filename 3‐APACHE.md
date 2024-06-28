@@ -19,4 +19,8 @@ Iremos verificar o status do nosso servidor web
 Primeiro vamos dar um reinício. Comando:`/etc/init.d/apache2 restart`
 Depois, usaremos o comando`/etc/init.d/apache2 status`
 
-![deu erro](https://github.com/toniellima/LINUX_UBUNTOSERVER/assets/117127841/edc170d4-1bfc-4850-a30c-5b8d3311a337)
+![prim 5](https://github.com/toniellima/LINUX_UBUNTOSERVER/assets/117127841/d889b6ec-ea6d-4be5-9c13-126c8384966c)
+
+* Iremos modificar o arquivo de configuração
+* Para isso, utilizaremos o comandonano sites-enabled/000-default.conf
+![prim 6](https://github.com/toniellima/LINUX_UBUNTOSERVER/assets/117127841/cc6c4098-6a9d-48b9-9ce7-65499f8c3448)
